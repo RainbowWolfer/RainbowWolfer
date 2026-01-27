@@ -5,9 +5,9 @@
 
 <p align="left"> <a href="https://github.com/ryo-ma/github-profile-trophy"><img src="https://github-profile-trophy.vercel.app/?username=rainbowwolfer&theme=onedark" alt="rainbowwolfer" /></a> </p>
 
-- 🔭 I’m currently working on [E621-Browser-For-UWP](https://github.com/RainbowWolfer/E621-Browser-For-UWP)
+- 🔭 I’m currently working on [Yiff-Browser](https://github.com/RainbowWolfer/YiffBrowser)
 
-- 🌱 I’m currently learning **Unity**
+- 🌱 I’m currently learning **Unity** & **Avalonia**
 
 - 👨‍💻 All of my projects are available at [https://github.com/RainbowWolfer](https://github.com/RainbowWolfer)
 
