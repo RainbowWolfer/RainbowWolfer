@@ -1,8 +1,8 @@
 <div align="center">
 
-# ❤️Hi, I'm R.Wolfer (RainbowWolfer) 🐺
+# ❤️ Hi, I'm R.Wolfer (RainbowWolfer) 🐺
 
-Furry developer building Windows desktop apps, small open-source tools, and the occasional Android app — still dreaming of making an indie game.
+Furry developer building Windows desktop apps, small open-source utilities and the occasional Android app, with a long-term dream of making an indie game.
 
 <p align="center">
   <a href="https://rainbowwolfer.github.io/"><img src="https://img.shields.io/badge/Website-rainbowwolfer.github.io-2589F5?style=flat-square&logo=astro&logoColor=white" alt="Website" /></a>
@@ -15,20 +15,22 @@ Furry developer building Windows desktop apps, small open-source tools, and the 
 
 ---
 
-- 🔭 Currently working on **[Yiff Browser](https://github.com/RainbowWolfer/YiffBrowser)** ([Website](https://rainbowwolfer.github.io/YiffBrowser/)) — a multi-site Windows desktop browser for E621, E926, Floofgens and Blep.art.
-- 🛠️ Day job by day, side projects by night: C# / .NET / WPF desktop apps, small utilities, and AI agents in my free time.
-- 🌐 More projects, notes, and VRChat snapshots live on **[rainbowwolfer.github.io](https://rainbowwolfer.github.io/)** (English / [中文](https://rainbowwolfer.github.io/zh/)).
-- 🐾 Fun fact: yes, I'm a furry — many of my side projects start from things I want as a fan.
+- 🔭 Building Windows desktop software with C#, .NET 10 and WPF, including **[Yiff Browser](https://github.com/RainbowWolfer/YiffBrowser)**, **[Simple File Explorer](https://github.com/RainbowWolfer/SimpleFileExplorer)** and **[Simple Excel Viewer](https://github.com/RainbowWolfer/SimpleExcelViewer)**.
+- 🛠️ Day job by day, side projects by night: desktop tools, Android apps and personal AI agents built in my free time.
+- 🌐 Full project timeline, dev notes and VRChat snapshots live on **[rainbowwolfer.github.io](https://rainbowwolfer.github.io/)** (English / [简体中文](https://rainbowwolfer.github.io/zh/)).
+- 🐾 Many of my side projects start from tools I want for my own daily workflow or as a fan in the furry community.
 
 ## Featured projects
 
 | Project | Description | Stack | Status |
 | --- | --- | --- | --- |
-| **[Yiff Browser](https://github.com/RainbowWolfer/YiffBrowser)** ([Site](https://rainbowwolfer.github.io/YiffBrowser/)) | Multi-site Windows desktop browser for E621, E926, Floofgens and Blep.art — a window per site, tabs, a download manager and a built-in video player | C#, .NET 10, WPF | Active |
-| **[SimpleExcelViewer](https://github.com/RainbowWolfer/SimpleExcelViewer)** | Lightweight Excel table viewer for Windows | C#, WPF | Active |
-| **[DocToPdfCLI](https://github.com/RainbowWolfer/DocToPdfCLI)** | CLI tool to convert Word documents to PDF via the Windows right-click context menu | C#, Inno Setup | Utility |
+| **[Yiff Browser](https://github.com/RainbowWolfer/YiffBrowser)** ([Site](https://rainbowwolfer.github.io/YiffBrowser/)) | Multi-site Windows desktop browser for E621, E926, Floofgens and Blep.art with per-site windows, colored tab groups, boolean tag rules and a built-in FFmpeg video player | C#, .NET 10, WPF | Active |
+| **[Simple File Explorer](https://github.com/RainbowWolfer/SimpleFileExplorer)** ([Site](https://rainbowwolfer.github.io/SimpleFileExplorer/)) | Fast, tabbed Windows file manager with zero-lock inline previews, direct archive browsing and optional NTFS MFT indexing | C#, .NET 10, WPF | Active |
+| **[Simple Excel Viewer](https://github.com/RainbowWolfer/SimpleExcelViewer)** ([Site](https://rainbowwolfer.github.io/SimpleExcelViewer/)) | Read-only CSV, Excel and JSONL viewer built with multi-core SIMD indexing and a custom bitmap grid for maximum opening speed | C#, .NET 10, WPF | Active |
+| **[Simple Keyboard Mouse Hook](https://github.com/RainbowWolfer/SimpleKeyboardMouseHook)** ([Site](https://rainbowwolfer.github.io/SimpleKeyboardMouseHook/)) | Lightweight Windows tray tool for keyboard-driven cursor movement, clicks, drag lock and scrolling | C#, .NET 10, WPF | Active |
+| **[DocToPdfCLI](https://github.com/RainbowWolfer/DocToPdfCLI)** | Windows command-line utility that converts Word documents to PDF from the Explorer right-click context menu | C#, Inno Setup | Active |
 | **[E621 Browser for UWP](https://github.com/RainbowWolfer/E621-Browser-For-UWP)** | Legacy UWP client for E621 and E926, superseded by Yiff Browser | C#, UWP | Archived |
-| **[My Space](https://github.com/RainbowWolfer/My-Space)** | University graduation project — Android social app with a Go backend and UWP admin client | Kotlin, Go, MySQL | Archived |
+| **[My Space](https://github.com/RainbowWolfer/My-Space)** | University graduation project featuring an Android social app, a Go backend server and a UWP admin client | Kotlin, Go, MySQL | Archived |
 
 ## Tech stack
 
@@ -42,21 +44,7 @@ Primary focus: **C#**, **.NET**, and **WPF / XAML**, alongside Go, Kotlin, Pytho
   </picture>
 </p>
 
-## GitHub stats
-
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=rainbowwolfer&show_icons=true&locale=en&theme=github_dark&disable_animations=true" />
-    <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api?username=rainbowwolfer&show_icons=true&locale=en&theme=default&disable_animations=true" />
-    <img height="170" src="https://github-readme-stats.vercel.app/api?username=rainbowwolfer&show_icons=true&locale=en&theme=github_dark&disable_animations=true" alt="R.Wolfer's GitHub Stats" />
-  </picture>
-  &nbsp;
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/top-langs?username=rainbowwolfer&layout=compact&locale=en&theme=github_dark&disable_animations=true" />
-    <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api/top-langs?username=rainbowwolfer&layout=compact&locale=en&theme=default&disable_animations=true" />
-    <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs?username=rainbowwolfer&layout=compact&locale=en&theme=github_dark&disable_animations=true" alt="Most Used Languages" />
-  </picture>
-</p>
+## GitHub activity
 
 <p align="center">
   <picture>
